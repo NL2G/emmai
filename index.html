@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>EMMAI workshop 2027</title>
+<meta name="claude:search" content="Website and program for EMMAI, a small invitation-only academic workshop on emotion and manipulation in argumentation, 3 to 5 February 2027 in Bavaria. Shows the three-day schedule, the topic, the organizers, the venue and related literature, under a row of speech bubbles that grow redder and more jagged. Also: conference page, agenda, timetable.">
+<meta name="description" content="EMMAI: Emotion and Manipulation in Argumentation. Invitation-only workshop, 3–5 February 2027, Strandhotel Seehof, Bavaria.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rethink+Sans:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fff,#1c0e1e);--ink:light-dark(#2c142b,#f6ebee);--soft:light-dark(#6a5468,#c9b6c6);--rule:light-dark(#ddd2dc,#4a3349);
+--hero:#e3e3e5;--title:#3a1838;
+--plum:#3a1838;--plum2:#28102a;--hot:#ff5a3c;--link:light-dark(#b52c12,#ff9079)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Rethink Sans",system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1240px;margin:auto;padding-inline:max(5vw,16px)}
+h1,h2,h3,p,ol,ul{margin:0;padding:0}ol,ul{list-style:none}
+h1,h2{font-weight:800;line-height:1.05;letter-spacing:-.02em;text-wrap:balance}
+a{color:inherit}a:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+
+header{background:var(--hero);color:var(--title)}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding-block:12px}
+nav b{font-size:20px;font-weight:800}
+nav div{display:flex;flex-wrap:wrap;gap:0 22px}
+nav a{display:flex;align-items:center;min-height:44px;font-weight:500;text-decoration:none}
+nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.intro{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:20px 48px;align-items:end;padding-block:clamp(20px,3.5vw,52px) 0}
+h1{font-size:clamp(34px,4.6vw,52px)}
+.intro p{font-size:18px}.intro strong{display:block;font-size:22px;line-height:1.3}
+.scene{display:block;width:100%;height:clamp(200px,25.7vw,430px);margin-top:clamp(20px,3vw,40px)}
+
+section{padding-block:clamp(48px,6vw,88px)}
+h2{font-size:clamp(32px,3.6vw,44px)}
+.days{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:48px 40px;margin-top:36px}
+h3{font-size:22px;font-weight:800;line-height:1.2;padding-bottom:14px;border-bottom:3px solid var(--ink)}
+h3 span{display:block;font-size:16px;font-weight:500;color:var(--soft)}
+.days li{display:grid;grid-template-columns:108px minmax(0,1fr);gap:12px;padding:14px 0;border-bottom:1px solid var(--rule);font-weight:700;font-size:18px;line-height:1.35}
+time{font-size:16px;font-weight:500;font-variant-numeric:tabular-nums;white-space:nowrap;line-height:1.5}
+.days .off{padding-block:8px;font-size:16px;font-weight:400;color:var(--soft)}
+.off time{font-weight:400}
+.days small{display:block;font-size:15px;font-weight:400;color:var(--soft)}
+.note{margin-top:24px;color:var(--soft);font-size:15px}
+
+.topic{background:var(--plum);color:#fff}
+.two{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:28px 64px}
+.two p{font-size:20px;line-height:1.5;max-width:60ch}.two p+p{margin-top:1em}
+.who{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:56px 64px}
+.who li,.who .place{font-size:clamp(22px,2.4vw,28px);font-weight:700;line-height:1.3}
+.who li{padding:14px 0;border-bottom:1px solid var(--rule)}
+.who small{display:block;font-size:16px;font-weight:400;color:var(--soft)}.proj{margin-top:24px;max-width:60ch}
+.lit{padding-top:0}.papers li{padding:16px 0;border-bottom:1px solid var(--rule);font-size:18px;font-weight:700;line-height:1.4}.papers li:first-child{padding-top:4px}.papers a{text-underline-offset:4px}.papers small{display:block;margin-top:4px;font-size:16px;font-weight:400;color:var(--soft)}
+.who h2{margin-bottom:20px}.who .place{padding-top:14px}.who .place+p{margin-top:8px}
+footer{background:var(--plum2);color:#fff;padding-block:28px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px}
+@media(max-width:1020px){.days{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){.intro,.two,.who{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.scene,nav div{display:none}section{padding-block:20px}.days{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav aria-label="Main"><b>EMMAI</b><div><a href="#program">Program</a><a href="#about">About</a><a href="#organizers">Organizers</a><a href="#venue">Venue</a><a href="#literature">Literature</a></div></nav>
+    <div class="intro">
+      <h1>Emotion and Manipulation in Argumentation</h1>
+      <p><strong>3–5 February 2027</strong>Strandhotel Seehof, Bavaria<br>Invitation-only workshop</p>
+    </div>
+  </div>
+  <!-- The same argument, retold: each speech bubble is redder and more distorted than the last -->
+  <svg class="scene" viewBox="0 0 1440 365" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Five speech bubbles in a row. The first is white and calm; each one after it is redder and more jagged.">
+      <path fill="#ffffff" d="M266 160L266 163L266 166L266 169L266 172L266 175L266 178L266 181L266 184L266 187L266 190L265 194L265 197L265 200L264 204L264 207L263 211L262 214L261 217L259 221L258 224L256 227L253 230L251 233L248 236L244 238L241 240L237 242L233 244L228 245L224 246L220 247L215 248L211 248L206 249L202 249L198 249L193 250L189 250L185 250L181 250L177 250L173 250L169 250L165 250L161 250L158 250L154 250L150 250L146 250L142 250L139 250L135 250L131 250L127 250L123 250L119 250L115 250L111 250L107 250L102 249L98 249L94 249L89 248L85 248L80 247L76 246L72 245L67 244L63 242L59 240L56 238L52 236L49 233L47 230L44 227L42 224L41 221L39 217L38 214L37 211L36 207L36 204L35 200L35 197L35 194L34 190L34 187L34 184L34 181L34 178L34 175L34 172L34 169L34 166L34 163L34 160L34 157L34 154L34 151L34 148L34 145L34 142L34 139L34 136L34 133L34 130L35 126L35 123L35 120L36 116L36 113L37 109L38 106L39 103L41 99L42 96L44 93L47 90L49 87L52 84L56 82L59 80L63 78L67 76L72 75L76 74L80 73L85 72L89 72L94 71L98 71L102 71L107 70L111 70L115 70L119 70L123 70L127 70L131 70L135 70L139 70L142 70L146 70L150 70L154 70L158 70L161 70L165 70L169 70L173 70L177 70L181 70L185 70L189 70L193 70L198 71L202 71L206 71L211 72L215 72L220 73L224 74L228 75L233 76L237 78L241 80L244 82L248 84L251 87L253 90L256 93L258 96L259 99L261 103L262 106L263 109L264 113L264 116L265 120L265 123L265 126L266 130L266 133L266 136L266 139L266 142L266 145L266 148L266 151L266 154L266 157ZM88 220H158L58 320Z"/>
+      <path fill="none" stroke="#3a1838" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" d="M75 129L90 129L105 129L120 129L135 129L150 129L165 129L180 129L195 129L210 129L225 129M75 165L88 165L101 165L114 165L127 165L140 165L153 165L166 165L179 165L192 165L205 165M75 201L83 201L92 201L100 201L109 201L117 201L125 201L134 201L142 201L151 201L159 201"/>
+      <path fill="#ffd9cc" d="M552 160L552 163L551 166L551 169L551 172L550 175L550 178L550 181L550 184L551 187L551 191L551 194L552 197L551 201L550 204L549 207L548 210L546 214L545 217L544 220L542 224L541 227L539 230L536 234L533 236L530 238L526 240L522 242L517 243L513 244L509 245L504 247L500 247L496 248L492 249L487 249L483 250L479 250L474 250L470 250L466 250L462 250L458 249L454 250L450 250L446 250L443 250L439 250L435 251L431 250L427 250L424 250L420 250L416 249L412 249L408 249L404 250L400 250L396 250L391 250L387 250L383 250L378 249L374 248L370 247L366 246L362 245L357 244L353 243L348 242L344 240L340 239L336 237L334 234L331 231L329 227L328 224L326 220L325 217L324 214L322 210L321 207L320 204L319 201L319 197L319 194L319 191L319 187L319 184L320 181L320 178L320 175L319 172L319 169L319 166L318 163L318 160L318 157L319 154L319 151L319 148L320 145L320 142L320 139L319 136L319 133L319 129L319 126L319 123L320 119L320 116L321 113L322 110L324 106L325 103L326 100L328 96L329 93L331 90L334 86L336 84L340 81L344 80L348 78L353 77L357 76L362 75L366 74L370 73L374 72L378 71L383 70L387 70L391 70L396 70L400 70L404 70L408 71L412 71L416 71L420 70L424 70L427 70L431 69L435 69L439 69L443 70L446 70L450 70L454 71L458 71L462 71L466 70L470 70L474 70L479 70L483 70L487 70L492 71L496 72L500 73L504 73L509 75L513 75L517 77L522 78L526 80L530 82L533 84L536 87L539 90L541 93L542 96L544 99L545 103L546 106L548 110L549 113L550 116L550 119L551 123L551 126L551 129L551 133L550 136L550 139L550 142L550 145L551 148L551 151L551 154L552 157ZM373 220H443L357 320Z"/>
+      <path fill="none" stroke="#3a1838" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" d="M360 129L375 130L390 128L405 130L420 128L435 130L450 128L465 130L480 128L495 130L510 129M360 165L373 166L386 164L399 166L412 164L425 166L438 164L451 166L464 164L477 166L490 165M360 201L368 202L377 200L385 202L394 200L402 202L410 200L419 202L427 200L436 202L444 201"/>
+      <path fill="#ffb09c" d="M842 160L840 163L838 166L836 169L834 172L833 174L831 177L833 180L834 184L836 187L837 191L838 195L839 198L838 201L836 204L834 207L832 210L830 213L827 216L827 220L827 223L826 227L824 231L822 234L820 238L816 239L811 241L807 242L802 243L797 243L792 244L788 245L785 247L781 248L777 250L773 251L769 252L764 251L760 251L755 250L751 249L746 248L742 247L739 248L735 249L731 250L728 251L724 252L720 254L716 253L712 251L709 250L705 249L701 247L698 246L694 247L689 248L685 250L680 251L675 252L670 254L666 252L663 250L659 248L656 246L653 244L649 242L644 242L639 242L633 242L628 241L623 240L618 239L617 235L615 231L614 227L614 223L613 219L613 215L610 213L608 210L606 207L604 204L603 201L601 198L602 194L603 191L604 187L605 184L606 181L607 177L606 175L605 172L604 169L603 166L602 163L601 160L602 157L603 154L604 151L605 148L606 145L608 143L607 139L605 136L604 133L603 129L602 125L600 122L602 119L604 116L606 113L609 110L611 108L614 105L614 101L614 97L614 93L615 89L616 85L618 81L623 79L628 79L633 78L639 78L644 78L650 78L653 76L656 74L659 72L663 70L666 68L670 67L675 68L680 69L685 70L689 71L694 72L698 74L701 72L705 71L709 70L712 69L716 68L720 67L724 68L728 69L731 70L735 71L739 72L742 73L747 72L751 71L755 70L760 70L764 69L769 68L773 69L777 70L781 72L785 73L788 75L792 76L797 77L802 77L807 78L812 79L816 80L821 82L823 85L825 89L826 93L826 97L827 101L826 105L829 107L831 110L834 113L836 116L838 118L840 121L839 125L837 129L836 133L834 136L832 140L830 143L832 146L834 148L836 151L838 154L840 157ZM658 220H728L656 320Z"/>
+      <path fill="none" stroke="#3a1838" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" d="M645 129L660 132L675 126L690 132L705 126L720 132L735 126L750 132L765 126L780 132L795 129M645 165L658 168L671 162L684 168L697 162L710 168L723 162L736 168L749 162L762 168L775 165M645 201L653 204L662 198L670 204L679 198L687 204L695 198L704 204L712 198L721 204L729 201"/>
+      <path fill="#ff8468" d="M1131 160L1128 163L1124 166L1121 169L1118 172L1115 174L1112 177L1115 180L1118 184L1121 187L1123 191L1125 195L1127 199L1125 202L1122 205L1119 207L1116 210L1113 212L1109 214L1110 218L1111 223L1111 227L1110 232L1110 236L1109 241L1103 241L1098 242L1092 242L1086 242L1080 241L1073 239L1071 242L1068 245L1066 248L1063 251L1060 254L1057 257L1051 255L1045 253L1040 250L1035 247L1030 244L1026 241L1023 244L1020 247L1016 250L1013 253L1009 257L1005 260L1001 257L997 253L994 250L990 247L987 243L984 240L980 244L975 247L970 250L964 253L959 255L953 258L950 255L947 251L944 248L942 245L939 242L937 239L931 240L925 241L918 242L912 242L906 242L901 241L900 236L899 232L899 227L900 223L900 218L901 214L897 212L894 210L891 207L888 205L886 202L883 199L885 195L887 191L889 187L892 184L894 180L897 177L894 174L892 172L889 169L886 166L883 163L880 160L883 157L886 154L889 151L893 149L896 146L900 144L897 140L893 137L889 133L885 129L882 124L878 119L882 117L887 115L891 113L896 111L901 110L906 109L904 104L901 98L899 93L898 87L897 82L897 76L904 77L911 77L918 78L925 79L932 80L938 82L940 78L942 75L944 72L947 69L950 66L954 64L959 66L965 68L970 70L975 72L979 74L983 76L987 74L990 72L994 70L997 68L1001 66L1005 65L1009 66L1013 68L1016 70L1020 72L1023 74L1027 76L1031 74L1035 72L1040 70L1045 68L1050 66L1056 64L1060 67L1063 69L1066 72L1068 75L1071 78L1073 81L1079 80L1085 79L1092 78L1098 77L1105 77L1112 77L1112 82L1112 87L1111 93L1109 98L1107 104L1104 109L1109 110L1114 111L1119 113L1124 115L1128 117L1133 119L1129 124L1125 128L1121 133L1117 137L1113 140L1109 144L1113 146L1117 149L1121 151L1125 154L1128 157ZM943 220H1013L955 320Z"/>
+      <path fill="none" stroke="#3a1838" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" d="M930 129L945 136L960 122L975 136L990 122L1005 136L1020 122L1035 136L1050 122L1065 136L1080 129M930 165L943 172L956 158L969 172L982 158L995 172L1008 158L1021 172L1034 158L1047 172L1060 165M930 201L938 208L947 194L955 208L964 194L972 208L980 194L989 208L997 194L1006 208L1014 201"/>
+      <path fill="#ff5a3c" d="M1419 160L1415 163L1410 166L1406 169L1402 171L1398 174L1394 176L1398 180L1402 183L1406 187L1410 192L1414 196L1418 201L1413 203L1409 205L1404 207L1398 209L1393 210L1387 210L1390 215L1393 221L1396 227L1398 234L1401 240L1402 247L1394 246L1385 244L1377 242L1368 239L1359 235L1351 231L1351 236L1351 242L1351 248L1350 254L1349 260L1347 267L1339 261L1332 256L1325 250L1319 244L1314 238L1309 233L1307 238L1304 244L1301 250L1298 256L1294 261L1290 266L1286 261L1282 255L1279 250L1276 245L1273 240L1271 236L1266 241L1260 245L1255 250L1249 254L1243 258L1236 261L1234 257L1231 252L1229 248L1227 244L1226 240L1224 236L1217 239L1210 241L1203 242L1196 243L1189 243L1182 244L1182 238L1183 233L1184 227L1186 222L1189 216L1192 211L1187 210L1182 209L1176 207L1171 206L1165 204L1159 202L1164 197L1169 192L1174 187L1180 183L1186 179L1193 175L1187 173L1181 171L1174 169L1167 166L1160 163L1153 160L1160 157L1167 154L1174 151L1181 149L1189 147L1197 146L1189 142L1182 137L1174 133L1167 128L1160 122L1153 116L1161 115L1169 114L1176 113L1184 112L1191 112L1198 112L1193 106L1188 99L1184 93L1181 86L1179 80L1178 73L1187 75L1195 76L1203 78L1211 80L1218 82L1225 85L1226 80L1227 76L1229 72L1232 68L1234 64L1237 61L1243 64L1249 67L1255 70L1260 73L1265 76L1269 80L1272 76L1275 73L1279 70L1282 67L1286 63L1290 59L1294 63L1298 66L1301 70L1305 74L1307 78L1310 83L1314 79L1319 75L1325 70L1331 65L1338 61L1346 55L1348 61L1350 66L1351 72L1351 78L1351 84L1350 90L1358 86L1367 82L1377 78L1386 75L1396 72L1407 70L1404 77L1400 85L1396 93L1391 100L1386 107L1380 113L1388 113L1396 112L1404 113L1411 114L1418 115L1424 117L1418 123L1412 128L1406 133L1400 137L1395 141L1390 145L1396 146L1401 149L1406 151L1411 154L1415 157ZM1228 220H1298L1254 320Z"/>
+      <path fill="none" stroke="#3a1838" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" d="M1215 129L1230 142L1245 116L1260 142L1275 116L1290 142L1305 116L1320 142L1335 116L1350 142L1365 129M1215 165L1228 178L1241 152L1254 178L1267 152L1280 178L1293 152L1306 178L1319 152L1332 178L1345 165M1215 201L1223 214L1232 188L1240 214L1249 188L1257 214L1265 188L1274 214L1282 188L1291 214L1299 201"/>
+  </svg>
+</header>
+
+<main>
+<section id="program"><div class="wrap">
+  <h2>Program</h2>
+  <div class="days">
+    <div><h3><span>Wednesday</span>3 February</h3><ol>
+      <li><time>13:00</time><div>Meeting at Nürnberg Hbf</div></li>
+      <li><time>14:45–16:00</time><div>Welcome and introductions<small>Steffen Eger</small></div></li>
+      <li class="off"><time>16:00–16:30</time>Break</li>
+      <li><time>16:30–17:00</time><div>Yamen Ajjour</div></li>
+      <li><time>17:00–17:30</time><div>Yanran Chen</div></li>
+      <li class="off"><time>18:00–20:00</time>Dinner</li>
+    </ol></div>
+    <div><h3><span>Thursday</span>4 February</h3><ol>
+      <li><time>9:00–9:30</time><div>Habernal</div></li>
+      <li><time>9:30–10:00</time><div>Maurice Jakesch</div></li>
+      <li class="off"><time>10:00–10:30</time>Break</li>
+      <li><time>10:30–11:00</time><div>Daxenberger</div></li>
+      <li><time>11:00–11:30</time><div>Barbara</div></li>
+      <li class="off"><time>11:30–12:30</time>Lunch</li>
+      <li><time>12:30–14:00</time><div>Forming groups</div></li>
+      <li class="off"><time>14:00–14:30</time>Break</li>
+      <li><time>14:30–16:00</time><div>Internal discussion</div></li>
+      <li class="off"><time>16:00–18:30</time>Social event</li>
+      <li class="off"><time>18:30–20:00</time>Dinner</li>
+    </ol></div>
+    <div><h3><span>Friday</span>5 February</h3><ol>
+      <li><time>9:00–10:15</time><div>Internal group discussion</div></li>
+      <li class="off"><time>10:15–10:45</time>Break</li>
+      <li><time>10:45–12:00</time><div>Mock grant writing</div></li>
+      <li class="off"><time>12:00–13:00</time>Lunch</li>
+      <li><time>13:00–14:15</time><div>Grant presentations</div></li>
+    </ol></div>
+  </div>
+  <p class="note">All times are local (CET).</p>
+</div></section>
+
+<section id="about" class="topic"><div class="wrap two">
+  <h2>How arguments move us, and how AI can misuse that</h2>
+  <div>
+    <p>EMMAI brings together a small group of about 6–9 experts to discuss how emotion and manipulation are used in arguments. A central question is how AI can manipulate human reasoning, and how this can be countered.</p>
+    <p>Participants present their current work, then plan joint papers and grant proposals together.</p>
+  </div>
+</div></section>
+
+<section><div class="wrap who">
+  <div id="organizers"><h2>Organizers</h2><ul><li>Yamen Ajjour<small>University of Technology Nuremberg (UTN)</small></li><li>Yanran Chen<small>University of Technology Nuremberg (UTN)</small></li><li>Steffen Eger<small>University of Technology Nuremberg (UTN)</small></li></ul>
+    <p class="proj">Related project: <b>EMCONA</b>, The Interplay of Emotions and Convincingness in Argument Mining for NLP</p></div>
+  <div id="venue"><h2>Venue</h2><p class="place">Strandhotel Seehof</p><p>Seestraße 33<br>91738 Pfofeld (Langlau)<br>Bavaria, Germany</p></div>
+</div></section>
+<section id="literature" class="lit"><div class="wrap two">
+  <h2>Literature</h2>
+    <ul class="papers">
+      <li><a href="https://arxiv.org/abs/2611.18607">Justification of Emotional Appeal in Computational Argumentation</a><small>Yanran Chen, Steffen Eger. 2026</small></li>
+      <li><a href="https://arxiv.org/abs/2510.09695">Emotionally Charged, Logically Blurred: AI-driven Emotional Framing Impairs Human Fallacy Detection</a><small>Yanran Chen, Lynn Greschner, Roman Klinger, Michael Klenk, Steffen Eger. 2025</small></li>
+      <li><a href="https://arxiv.org/abs/2503.00024">Do Emotions Really Affect Argument Convincingness? A Dynamic Approach with LLM-based Manipulation Checks</a><small>Yanran Chen, Steffen Eger. 2025</small></li>
+    </ul>
+</div></section>
+</main>
+<footer><div class="wrap"><span>EMMAI: Emotion and Manipulation in Argumentation</span><span>3–5 February 2027</span></div></footer>
+</body>
+</html>
